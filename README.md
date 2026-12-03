@@ -1,2 +1,2 @@
-# Easy-Quren
+# Easy-Quran
 Easy Quran Education
