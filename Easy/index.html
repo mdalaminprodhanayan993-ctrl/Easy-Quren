@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Quran শিক্ষা</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Arial', sans-serif; }
+        body { background-color: #f4f6f5; color: #333; line-height: 1.6; padding-bottom: 60px; }
+        header { background-color: #1a5f47; color: white; padding: 2rem 1rem; text-align: center; }
+        nav { display: flex; justify-content: center; background-color: #2c786c; padding: 0.5rem; position: sticky; top: 0; z-index: 1000; flex-wrap: wrap; }
+        nav a { color: white; text-decoration: none; padding: 0.5rem 1rem; font-weight: bold; margin: 2px; }
+        nav a:hover { background-color: #1a5f47; border-radius: 5px; }
+        .container { padding: 20px; max-width: 900px; margin: auto; }
+        .card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: #1a5f47; margin-bottom: 15px; border-bottom: 2px solid #e0e0e0; padding-bottom: 5px; }
+        .bismillah { font-size: 2.5rem; color: #1a5f47; text-align: center; margin: 20px 0; font-family: serif; }
+        .audio-section { margin-top: 15px; background: #e8f5e9; padding: 12px; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; border: 1px solid #c8e6c9; }
+        audio { width: 65%; }
+        .surah-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+        .surah-item { background: #fff5e6; padding: 10px; border-radius: 5px; text-align: center; border: 1px solid #ffeaa7; font-size: 0.9rem; }
+        ul { margin-left: 20px; }
+        li { margin-bottom: 10px; }
+        footer { text-align: center; padding: 20px; background-color: #1a5f47; color: white; position: fixed; bottom: 0; width: 100%; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Easy Quran শিক্ষা</h1>
+        <p>সহজভাবে শিখুন পবিত্র কুরআন ও মাসলা-মায়াসেল</p>
+    </header>
+
+    <nav>
+        <a href="#home">হোম</a>
+        <a href="#alphabet">আরবি হরফ</a>
+        <a href="#harakat">হরকত</a>
+        <a href="#surahs">১১৪টি সূরা</a>
+        <a href="#masail">মাসলা-মায়াসেল</a>
+        <a href="#practice">অনুশীলন</a>
+    </nav>
+
+    <div class="container">
+        <!-- হোম সেকশন -->
+        <section id="home" class="card">
+            <h2>আসসালামু আলাইকুম 🌙</h2>
+            <p>Easy Quran শিক্ষা অ্যাপে আপনাকে স্বাগতম। নিচে আপনার প্রয়োজনীয় সকল ফিচার সাজানো হয়েছে।</p>
+            <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+        </section>
+
+        <!-- আরবি হরফ -->
+        <section id="alphabet" class="card">
+            <h2>আরবি হরফ শিক্ষা</h2>
+            <p>২৯টি হরফের সঠিক উচ্চারণ শুনুন ও শিখুন।</p>
+            <div class="audio-section">
+                <span>১. আলিফ (أ)</span>
+                <audio controls>
+                    <source src="alif_audio_url.mp3" type="audio/mpeg">
+                    আপনার ব্রাউজার অডিও সাপোর্ট করে না।
+                </audio>
+            </div>
+            <div class="audio-section">
+                <span>২. বা (ب)</span>
+                <audio controls>
+                    <source src="baa_audio_url.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+
+        <!-- হরকত শিক্ষা -->
+        <section id="harakat" class="card">
+            <h2>হরকত শিক্ষা</h2>
+            <p>যবর, যের, পেশ এবং তানবিনের উচ্চারণ।</p>
+            <div class="audio-section">
+                <span>যবরের উচ্চারণ (َ )</span>
+                <audio controls>
+                    <source src="zabar_audio_url.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+
+        <!-- ১১৪টি সূরা -->
+        <section id="surahs" class="card">
+            <h2>পবিত্র কুরআনের ১১৪টি সূরা</h2>
+            <p>তালিকা থেকে সূরা নির্বাচন করুন। (পরবর্তীতে অডিও যুক্ত করা হবে)</p>
+            <div class="surah-grid" style="margin-top: 15px;">
+                <div class="surah-item">১. সূরা আল-ফাতিহা</div>
+                <div class="surah-item">২. সূরা আল-বাকারাহ</div>
+                <div class="surah-item">৩. সূরা আলেই ইমরান</div>
+                <div class="surah-item">৪. সূরা আন-নিসা</div>
+                <div class="surah-item">৫. সূরা আল-মায়িদাহ</div>
+                <div class="surah-item">৬. সূরা আল-আনআম</div>
+                <div class="surah-item">৭. সূরা আল-আরাফ</div>
+                <div class="surah-item">৮. সূরা আল-আনফাল</div>
+                <div class="surah-item">৯. সূরা আত-তাওবাহ</div>
+                <div class="surah-item">১০. সূরা ইউনুস</div>
+                <!-- এখানে বাকি সূরাগুলো যোগ হবে -->
+                <div class="surah-item">১১৪. সূরা আন-নাস</div>
+            </div>
+        </section>
+
+        <!-- মাসলা-মায়াসেল -->
+        <section id="masail" class="card">
+            <h2>জরুরি মাসলা-মায়াসেল</h2>
+            <p>দৈনন্দিন জীবনের প্রয়োজনীয় মাসলাসমূহ:</p>
+            <ul style="margin-top: 10px;">
+                <li><strong>পবিত্রতা:</strong> অজু, তায়াম্মুম এবং গোসলের সঠিক নিয়মাবলি।</li>
+                <li><strong>সালাত:</strong> পাঁচ ওয়াক্ত ফরজ নামাজের নিয়ত, রাকাত সংখ্যা ও নিয়ম।</li>
+                <li><strong>রোজা:</strong> রোজার ফজিলত, সেহরি ও ইফতারের মাসলা-মায়াসেল।</li>
+            </ul>
+        </section>
+
+        <!-- অনুশীলন -->
+        <section id="practice" class="card">
+            <h2>অনুশীলন ও তিলাওয়াত</h2>
+            <p>ছোট সূরাগুলোর তিলাওয়াত শুনুন ও নিজের তিলাওয়াত মিলিয়ে নিন।</p>
+            <div class="audio-section">
+                <span>সূরা আল-ফাতিহা তিলাওয়াত</span>
+                <audio controls>
+                    <source src="fatihah_audio_url.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; ২০২৬ Easy Quran শিক্ষা অ্যাপ</p>
+    </footer>
+
+</body>
+</html>
